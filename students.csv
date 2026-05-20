@@ -1,0 +1,101 @@
+student_id,name,email,age,city
+1,Kevin Gonzalez,vroberts@example.org,24,Patelmouth
+2,Jeffrey Williams,browngary@example.com,18,Lake Jennifer
+3,Jesus Mann,eric26@example.com,24,Port Cathyview
+4,Andrew Bradley,williamspaul@example.com,20,East Brianna
+5,Adam Munoz,michaelmendoza@example.net,25,South Juanville
+6,Jared Bruce,zmarshall@example.com,21,Donovanport
+7,Brian Rojas,sarah66@example.org,21,New Deborah
+8,Steven James,kevin61@example.org,21,Reynoldsshire
+9,Anthony Clark,christine58@example.net,24,Derrickstad
+10,Brian Haynes,joseph47@example.org,25,Whiteheadburgh
+11,Veronica Brooks,danielbradley@example.org,20,North Erintown
+12,Sarah Miller,campbellamy@example.com,19,Conwayton
+13,Katherine Morse,wthompson@example.net,24,New Micheal
+14,Jerry Young,andersonpaul@example.com,18,Ginaport
+15,Anthony King,simsedward@example.org,24,Santosland
+16,Latoya White,mary17@example.org,19,North Zacharyport
+17,Jeffrey Bryant,rogermunoz@example.org,20,South Richard
+18,Catherine Long,sandersjanice@example.org,20,Lake Dana
+19,Megan Murray,ioneal@example.com,20,Christinaborough
+20,John Russo,wwilliams@example.org,22,New Edwintown
+21,Heather Medina,lewiskyle@example.org,19,South Ethanstad
+22,David Singh,tammyhunt@example.net,25,West Crystal
+23,Megan Howe,adambond@example.org,23,Caseyport
+24,Amber Arnold,iwelch@example.org,18,South Pamelaview
+25,Abigail Jackson,jwright@example.org,22,Burtonberg
+26,William King,brandonnelson@example.net,19,Lake Daniellefurt
+27,Nancy Bullock,andrewgreen@example.com,18,East Carmenberg
+28,Jennifer Brooks,martinezangela@example.com,20,Michaelville
+29,Nathan Roberts,william66@example.org,22,North Sarahburgh
+30,Anthony Vazquez,adamsjesse@example.com,22,Greenfort
+31,Erin Drake,karenmoreno@example.org,21,East Amy
+32,Laura Brooks,pknapp@example.com,24,Harveymouth
+33,Linda Ramirez,reedbrittany@example.com,24,Christineland
+34,Jennifer Patel,jorge88@example.org,23,Jamesbury
+35,Jennifer Reese,kevin55@example.net,24,South Hectormouth
+36,Michael Payne,dwalsh@example.org,23,Patrickborough
+37,Cody Bradley,hensleyandrea@example.com,22,Robinmouth
+38,Matthew Spears,kristine37@example.org,21,Parrishshire
+39,Brian Johnson,cwatts@example.org,24,Jasmineside
+40,Victoria Bowers,nicholas28@example.net,18,Shannonmouth
+41,Amber Williams,morrowhayley@example.net,24,North Deborah
+42,Angela Perry,daviescarla@example.com,18,Flemingfurt
+43,Veronica Mason,halekimberly@example.com,24,East Taylorshire
+44,Kevin Wells,pevans@example.net,23,Johnsonberg
+45,Jason Edwards,vkim@example.com,22,Lake Jamesfort
+46,Victor Grant,leemelvin@example.org,25,Robertburgh
+47,Sherry Davis,christopher44@example.net,18,Mooreburgh
+48,Michael Powell,qdoyle@example.net,20,Emilyland
+49,Kelly Villarreal,john00@example.com,24,South Sherry
+50,Robert Lopez,brittany09@example.com,20,North Marissa
+51,Kevin Wilson,jamespierce@example.org,22,Duranstad
+52,Robert Armstrong,morgankenneth@example.org,22,Parkmouth
+53,Barbara Kelly,michellewhite@example.org,19,Evansshire
+54,James Shaw,michellewatkins@example.net,22,South James
+55,Sherry Graham,john42@example.org,18,Lake Rachelville
+56,Kara Miller,dcollins@example.org,21,East Nicole
+57,Miranda Rasmussen,vray@example.net,19,Port Brianberg
+58,Mr. Shawn Sharp,donnajohnson@example.com,22,Lake Crystalburgh
+59,Michelle Barnes,anthonycherry@example.org,21,Brownburgh
+60,Cheryl Crawford,laurie14@example.org,23,South Mary
+61,Jasmine Bishop,jeffery19@example.org,19,North Joshua
+62,Jeffrey Smith,sgarcia@example.com,22,New Bryan
+63,Cory Smith,christophernelson@example.com,20,Georgeburgh
+64,Nicole Haas,jacob38@example.net,20,Port Loretta
+65,Ashley King,matthewfaulkner@example.org,18,Christinafurt
+66,Cory Nichols,wolfjames@example.net,23,Jasonhaven
+67,Mr. Derek Hernandez,stevensjustin@example.net,23,New John
+68,Michael Ayers,penny16@example.org,22,Eatonbury
+69,Stephanie Pena,jacqueline77@example.com,18,East Rhondaport
+70,Brian Cline,victoria70@example.org,19,Thomasville
+71,Alyssa Kirk,scott71@example.com,18,Douglasmouth
+72,Paula Evans,sanfordrussell@example.net,20,Adamsmouth
+73,Joseph King,nquinn@example.com,24,Robersonview
+74,Rhonda Alvarez,stephaniebyrd@example.com,18,Lake Hannah
+75,Ashley Barker,cevans@example.com,23,South Lauraport
+76,Sandra Norman,qjones@example.net,22,South Ann
+77,Leonard Richard,kristawilson@example.net,23,Torresberg
+78,Matthew Brown,tammy74@example.org,21,South Thomasmouth
+79,Monica Haas,melissawhite@example.com,21,North Jose
+80,Thomas Butler,kayla27@example.com,18,South Sophia
+81,Jared Roberts,njones@example.com,21,West Jessicaton
+82,Stacey Turner,fergusonmanuel@example.org,25,Robertsbury
+83,Robert Cochran,russellschwartz@example.org,24,East Jamesland
+84,April Logan,thomasshea@example.org,23,Lake Kimberly
+85,Carl Greene,patriciahansen@example.com,18,South Nicholas
+86,Michael Reynolds,allisoncarter@example.net,21,Lake Glenton
+87,Jamie Williams,tracyaguilar@example.net,24,New Michael
+88,Casey Lee,amanda58@example.org,22,Mezastad
+89,Roger Avila,vegaryan@example.org,24,Popemouth
+90,James Bradley,williamsdylan@example.com,24,Hollyville
+91,Vincent Holmes,wmarshall@example.org,21,Elizabethhaven
+92,Jay Smith,bcruz@example.org,20,Lake Christopher
+93,Mark Martinez,fyang@example.net,18,Terrancechester
+94,Felicia Hill,ggriffin@example.com,23,Lake Olivia
+95,Warren Oneill,reginalowe@example.com,21,New Craig
+96,Mark Green,greencindy@example.com,18,Alexandershire
+97,Kellie Williams,ricky54@example.org,18,North Stephen
+98,Kelly Curtis,cwallace@example.com,21,Wuhaven
+99,Tammy Brown,patrick70@example.com,24,West Michaelfurt
+100,Michael James,martin68@example.com,25,Bethburgh
